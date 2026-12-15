@@ -106,7 +106,7 @@ footer{
     opacity: 0;
     transform: translateY(40px);
 }
-reveal.visible{
+.reveal.visible{
     opacity: 1;
     transform: translateY(0);
 }
@@ -120,7 +120,7 @@ reveal.visible{
         opacity: 1;
     }
 }
-body.dark-mode{
+body.dark{
     background: #0f172a;
     color: #e2e8f0;
 }
