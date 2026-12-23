@@ -1,57 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lenoy Fernandes | Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lenoy Fernandes - Resume</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-
 <body>
+  <div class="toolbar no-print">
+    <button type="button" id="print-btn">Save as PDF</button>
+    <button type="button" id="theme-btn">Dark mode</button>
+    <button type="button" id="copy-btn">Copy email</button>
+  </div>
+
+  <noscript>Please turn on JavaScript to view this resume.</noscript>
+
+  <main class="page">
     <header>
-        <img src="images/images/lenoy.png" alt="Lenoy Fernandes" class="profile-image">
-        <h1>Lenoy Fernandes</h1>
-        <nav>
-           <a href="#about">About</a>
-           <a href="#skills">Skills</a>
-           <a href="#projects">Projects</a>
-           <a href="#contact">Contact</a>
-        </nav>
-        <button id="theme-toggle">Toggle Theme</button>
+      <h1>Lenoy Veliston Fernandes</h1>
+      <p class="role">Web Developer | Seeking a Web Development Internship</p>
+      <p class="contact">
+        Margao, Goa, India |
+        <a href="https://wa.me/919322478797" target="_blank" rel="noopener noreferrer">WhatsApp: +91 9322478797</a> |
+        <a href="mailto:fernandeslen0805@gmail.com">fernandeslen0805@gmail.com</a>
+      </p>
+      <p class="contact">
+        <a href="https://github.com/lenoyfernandes05" target="_blank" rel="noopener noreferrer">github.com/lenoyfernandes05</a> |
+        <a href="https://www.linkedin.com/in/lenoy-fernandes-592099455" target="_blank" rel="noopener noreferrer">linkedin.com/in/lenoy-fernandes-592099455</a>
+      </p>
     </header>
-    <main>
-        <section id="about">
-            <h2>About Me</h2>
-            <p>Hello! I'm Lenoy Fernandes, a passionate web developer with experience in creating dynamic and responsive websites. I enjoy turning ideas into reality using code.</p>
-        </section>
-        <section id="skills">
-            <h2>Skills</h2>
-            <ul>
-                <li>HTML, CSS, JavaScript</li>
-                <li>C, C++, Java</li>
-                <li>React, Node.js</li>
-                <li>Responsive Design</li>
-                <li>Version Control (Git)</li>
-            </ul>
-        </section>
-        <section id="projects">
-            <h2>Projects</h2>
-            <div class="card">
-                <h3>Portfolio Website</h3>
-                <p>This is my personal portfolio website, built with HTML, CSS, and JavaScript.</p>
-                <a href="https://github.com/lenoyfernandes05/Portfolio" target="_blank" rel="noopener noreferrer">View Project</a>
-            </div>
-        </section>
-        <section id="contact">
-            <h2>Contact</h2>
-            <p>Email: fernandeslen0805@gmail.com</p>
-            <p>Phone: +91 9322478797</p>
-            <p>GitHub: <a href="https://github.com/lenoyfernandes05" target="_blank" rel="noopener noreferrer">github.com/lenoyfernandes05g</a></p>
-        </section>
-    </main>
-    <footer>
-        <p>&copy; 2026 Lenoy Fernandes. All rights reserved.</p>
-    </footer>
+
+    <section>
+      <h2>Summary</h2>
+      <p>
+        Web development graduate from Digicom Training Academy, Margao, with hands-on experience in HTML, CSS and
+        JavaScript. Built and deployed three projects using Git and GitHub. Looking for an internship to grow
+        as a web developer.
+      </p>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <ul class="skills" id="skills-list"></ul>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div id="projects-list"></div>
+    </section>
+
+    <section>
+      <h2>Education and Training</h2>
+      <div id="education-list"></div>
+    </section>
+
+    <section>
+      <h2>Certifications</h2>
+      <ul id="cert-list"></ul>
+    </section>
+  </main>
 </body>
 </html>
