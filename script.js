@@ -12,7 +12,7 @@ const resume = {
       title: "Online Resume Website",
       tech: "HTML, CSS, JavaScript",
       live: "https://lenoyfernandes05.github.io/Portfolio/",
-      liveText: "lenoyfernandes05.github.io/Portfolio",
+      liveText: "Portfolio",
       code: "https://github.com/lenoyfernandes05/Portfolio",
       codeText: "github.com/lenoyfernandes05/Portfolio",
       bullets: [
@@ -25,7 +25,7 @@ const resume = {
       title: "To-Do List App",
       tech: "HTML, CSS, JavaScript, localStorage",
       live: "https://lenoyfernandes05.github.io/todo-app/",
-      liveText: "lenoyfernandes05.github.io/todo-app",
+      liveText: "To-Do List App",
       code: "https://github.com/lenoyfernandes05/todo-app",
       codeText: "github.com/lenoyfernandes05/todo-app",
       bullets: [
@@ -38,7 +38,7 @@ const resume = {
       title: "Sign-Up and Login Form",
       tech: "HTML, CSS, JavaScript, Web Crypto API",
       live: "https://lenoyfernandes05.github.io/form-validation/",
-      liveText: "lenoyfernandes05.github.io/form-validation",
+      liveText: "Sign-Up and Login Form",
       code: "https://github.com/lenoyfernandes05/form-validation",
       codeText: "github.com/lenoyfernandes05/form-validation",
       bullets: [
