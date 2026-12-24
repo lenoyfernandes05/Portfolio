@@ -69,7 +69,7 @@ const resume = {
       detail: "C, C++, Java, DBMS, MS Office, Tally with GST, PageMaker, CorelDRAW, InDesign",
     },
     {
-      title: "Teaching Job Training",
+      title: "Internship",
       date: "22 Sep 2026 - 23 Oct 2026",
       sub: "Digicom Training Academy, Margao | Conduct: Very Good",
       detail: "",
